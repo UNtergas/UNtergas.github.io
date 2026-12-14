@@ -53,7 +53,6 @@ INSA Centre Val de Loire
 - System: Linux (daily driver: niri, Hyprland), Bash, Git
 - AI: Claude Code (plugin author: skills, hooks), Codex; code from my specs, reviewed by diff
 - Spoken: English C1 (TOEIC 970/990), French B2 (DELF B2, 72.5/100), Vietnamese native
-- Right to work: authorised to work in France, no sponsorship needed
 
 ## Interest {grid}
 - Systems & simulation: relational Notion base for esports leagues: auto-ranking formulas, linked player/team/nation pages

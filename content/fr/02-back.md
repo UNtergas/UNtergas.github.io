@@ -53,6 +53,7 @@ INSA Centre Val de Loire
 - Système: Linux (au quotidien : niri, Hyprland), Bash, Git
 - IA: Claude Code (auteur de plugin : skills, hooks), Codex ; code à partir de mes specs, relu au diff
 - Langues: anglais C1 (TOEIC 970/990), français B2 (DELF B2, 72,5/100), vietnamien langue maternelle
+- Autorisation de travail: autorisé à travailler en France, aucune démarche employeur requise
 
 ## Intérêts {grid #interest}
 - Systèmes & simulation: base Notion relationnelle pour des ligues esport : classements automatiques, pages joueur/équipe/nation liées
